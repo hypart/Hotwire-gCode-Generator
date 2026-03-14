@@ -1,0 +1,11 @@
+Foam block dimensions:
+  length: 500.0 mm
+  min width: 183.0 mm
+  min height: 95.0 mm
+  center position: 91.0 mm
+
+synch point pairs:
+    [(0, 0), (180, 195), (218, 217), (339, 349), (378, 371), (691, 714), (725, 731), (802, 815), (835, 832), (1149, 1123), (1159, 1134)] 
+
+Warnings:
+-Discontinuous DXF, joined closest segments. Check parsed DXFs (blue) thorougly
